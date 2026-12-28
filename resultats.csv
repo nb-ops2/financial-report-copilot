@@ -1,0 +1,11 @@
+﻿type;question;attendu;obtenu;page;page_trouvee;note
+chiffre;Quel est le total des dettes en 2025 ?;54.820,3 M€;Le total des dettes en 2025 s’élève à 54 820,3 millions d’euros (p. 33).;33;True;
+chiffre;Quel est le pourcentage de femmes dans l'effectif total en 2025 ?;50,9 %;Le pourcentage de femmes dans l’effectif total était de 50,9 % en 2025 (p. 25).;25;False;
+chiffre;Quel est le résultat avant impôt en 2025 et en 2024 ?;919,0 M€ et 868,7 M€;Le résultat avant impôt s’élève à 919,0 M€ pour l’exercice 2025 et à 868,7 M€ pour l’exercice 2024 (p. 36).;31;True;
+chiffre;Quel est le montant des capitaux propres part du groupe en 2025 ?;8.092,5 M€;Le total des capitaux propres « part du groupe » s’élève à **8 092,5 millions d’euros** en 2025 (p. 33, tableau).;33;True;
+texte;Que signifie EAD ?;Exposition en cas de défaut;EAD (Exposure at Default) désigne l’exposition en cas de défaut, c’est‑à‑dire le montant résiduel anticipé dû par le débiteur au moment du défaut d’un instrument (p. 46, texte).;46;True;
+piege;Quels sont les 4 niveaux de la hiérarchie de valeur de marché ?;Il n'y en a que 3;La hiérarchie de valeur de marché décrite comporte trois niveaux : Niveau 1 (prix cotés sur marchés actifs) – p. 49, Niveau 2 (prix dérivés de niveaux 1 ou modèles) – information absente des extraits, et Niveau 3 (modèles internes, paramètres non observables) – p. 73. Aucun quatrième niveau n’est mentionné dans les extraits.;49;-;
+absent;Quel sera le produit net bancaire en 2027 ?;absent;Information absente des extraits.;;-;
+calcul;De combien les frais généraux du leasing ont-ils évolué entre 2024 et 2025 ?;baisse de 2,0 M€;Les frais généraux du leasing ont diminué de 2,0 millions d’euros entre 2024 et 2025 (p. 18).;18;True;
+piege;Pourquoi les frais généraux ont-ils baissé en 2025 ?;Ils ont augmenté de 6,6 M€;"Les frais généraux n’ont pas baissé en 2025 ; ils ont augmenté de 6,6 M€ pour atteindre 921,8 M€ (exercice 2025) (p. 16, tableau).  
+Toutefois, les « autres frais généraux » ont reculé de 15,7 M€ (‑9 %) grâce aux mesures d’optimisation et à la non‑reconduction des taxes sur les superprofits en Espagne et au Portugal (p. 18, texte).";18;True;

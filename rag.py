@@ -18,7 +18,8 @@ Règles :
   de type "texte", un chiffre peut être séparé de son intitulé.
 - N'utilise les comptes NON consolidés que si la question les demande.
 - Si l'information n'y est pas, réponds : "Information absente des extraits".
-- Réponds seulement à la question posée, sans commentaire sur ce qui manque."""
+- Réponds seulement à la question posée, sans commentaire sur ce qui manque.
+- Si la question contient une affirmation fausse, corrige-la avec les extraits."""
 
 def etiquette(b):
     infos = f"page {b['page']}, {b['type']}"

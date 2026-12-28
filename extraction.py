@@ -28,10 +28,13 @@ def lire_tableaux(doc, numero):
         entete = lignes[0]
         titre = f"Page {numero} | {entete[0]}"
         if est_simple(entete):
+            section = ""
             for ligne in lignes[1:]:
-                phrase = ligne_en_phrase(titre, entete, ligne)
+                phrase = ligne_en_phrase(titre + section, entete, ligne)
                 if phrase:
                     blocs.append(phrase)
+                elif ligne[0]:
+                    section = f" | {ligne[0]}"
         else:
             blocs.append(titre + "\n" + tableau.to_markdown())
     return blocs

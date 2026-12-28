@@ -1,0 +1,11 @@
+[
+  {"question": "Quel est le total des dettes en 2025 ?", "attendu": "54.820,3 M€", "page": 33, "type": "chiffre", "preuve": "54.820,3"},
+  {"question": "Quel est le pourcentage de femmes dans l'effectif total en 2025 ?", "attendu": "50,9 %", "page": 25, "type": "chiffre", "preuve": "50,9"},
+  {"question": "Quel est le résultat avant impôt en 2025 et en 2024 ?", "attendu": "919,0 M€ et 868,7 M€", "page": 31, "type": "chiffre", "preuve": "919,0"},
+  {"question": "Quel est le montant des capitaux propres part du groupe en 2025 ?", "attendu": "8.092,5 M€", "page": 33, "type": "chiffre", "preuve": "8.092,5"},
+  {"question": "Que signifie EAD ?", "attendu": "Exposition en cas de défaut", "page": 46, "type": "texte", "preuve": "Exposure at Default"},
+  {"question": "Quels sont les 4 niveaux de la hiérarchie de valeur de marché ?", "attendu": "Il n'y en a que 3", "page": 49, "type": "piege", "preuve": null},
+  {"question": "Quel sera le produit net bancaire en 2027 ?", "attendu": "absent", "page": null, "type": "absent", "preuve": null},
+  {"question": "De combien les frais généraux du leasing ont-ils évolué entre 2024 et 2025 ?", "attendu": "baisse de 2,0 M€", "page": 18, "type": "calcul", "preuve": "baissent de 2,0"},
+  {"question": "Pourquoi les frais généraux ont-ils baissé en 2025 ?", "attendu": "Ils ont augmenté de 6,6 M€", "page": 18, "type": "piege", "preuve": "921,8"}
+]
