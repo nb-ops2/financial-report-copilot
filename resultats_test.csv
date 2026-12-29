@@ -1,0 +1,13 @@
+﻿type;question;attendu;obtenu;page;page_trouvee;note
+chiffre;Quelles sont les charges générales d'exploitation en 2024 ?;875,5 M€;Les charges générales d’exploitation s’élèvent à **875,5 M€** pour l’exercice 2024 (p. 31).;57;True;
+chiffre;Quel est le produit net bancaire du Leasing International en 2025 ?;1.014,2 M€;Le produit net bancaire du Leasing International s’élève à 1 014,2 M€ en 2025 (p. 66).;66;True;
+calcul;De combien l'inflation évolue-t-elle entre 2025 et 2026 au Luxembourg ?;baisse de 0,44 point (de 2,26 % à 1,82 %);Information absente des extraits.;59;-;
+chiffre;Quel est le montant des dettes représentées par un titre en valeur de marché par résultat en 2025 ?;19,1 M€;Le montant des dettes représentées par un titre en valeur de marché par résultat s’élève à **19,1 millions d’euros** pour l’exercice 2025 (p. 89).;33;True;
+calcul;De combien les encours dépréciés (strate 3) ont-ils varié entre fin 2024 et fin 2025 ?;174,7 M€;Les encours dépréciés (strate 3) sont passés de 1 441,8 M€ à 1 616,5 M€, soit une hausse de 174,7 M€ (p. 78).;78;-;
+calcul;De combien ont évolué les dettes subordonnées consolidées entre 2024 et 2025 ?;baisse de 21,4 M€ (de 21,4 à 0,0);Les dettes subordonnées consolidées sont passées de 21,4 M€ en 2024 à 0,0 M€ en 2025, soit une diminution de 21,4 M€ (p. 33).;33;True;
+chiffre;Quel est le coût du risque en 2025 ?;175,4 M€;Le coût du risque pour l’exercice 2025 s’élève à **175,4 M€** (page 31, tableau). Information tirée du tableau « Coût du risque » qui indique (175,4) M€ pour 2025.;16;True;
+chiffre;Quel est le total de l'actif non consolidé en 2025 ?;55.454,6 M€;Le total de l’actif non consolidé au 31 décembre 2025 s’élève à **55 454,6 M€** (p. 108).;108;True;
+graphique;Quels étaient les frais généraux de BGL en 2024, hors leasing ?;425,4 M€;Information absente des extraits.;18;False;
+calcul;De combien de % les dettes envers la clientèle ont-elles augmenté en 2025 ?;+8,4 %;Les dettes envers la clientèle sont passées de 36 836,1 M€ en 2024 à 39 935,8 M€ en 2025, soit une hausse de ≈ 8,4 % (p. 80).;33;True;
+piege;Pourquoi le total de l'actif a-t-il baissé en 2025 ?;Il a augmenté, de 63.072,0 à 64.599,1 M€;"Le total de l’actif n’a pas baissé en 2025 ; il est passé de 53 234,2 M€ en 2024 à 55 454,6 M€ en 2025, soit une hausse (p. 108).";33;False;
+absent;Combien d'agences la banque possède-t-elle au Japon ?;absent;Information absente des extraits.;;-;
